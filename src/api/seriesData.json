@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Lovely runner",
+        "id": "lovely-runner",
+        "img_url": "http://localhost:5173/bedroom1.jpg",
+        "rating": "9.8",
+        "description": "eti amader notun ekti loop list card er content, amra khub khushi",
+        "cast": ["Kim je amar dekha pabe na", "song gion he"],
+        "genre": ["janina kisob lekhse"],
+        "watch_url": "https://www.viki.com/tv/40466c-lovely-runner"
+    },
+    {
+        "name": "Stranger things",
+        "id": "stranger-things",
+        "img_url": "http://localhost:5173/bedroom2.jpg",
+        "rating": "5.8",
+        "description": "eti amader notun ekti loop list card er content, amra khub khushi",
+        "cast": ["Kim je amar dekha pabe na", "song gion he"],
+        "genre": ["janina kisob lekhse"],
+        "watch_url": "https://www.viki.com/title/80189685"
+    },
+    {
+        "name": "The Witcher",
+        "id": "the-witcher",
+        "img_url": "http://localhost:5173/bedroom4.jpg",
+        "rating": "6.8",
+        "description": "eti amader notun ekti loop list card er content, amra khub khushi",
+        "cast": ["Kim je amar dekha pabe na", "song gion he"],
+        "genre": ["janina kisob lekhse"],
+        "watch_url": "https://www.viki.com/title/80057281"
+    }
+]

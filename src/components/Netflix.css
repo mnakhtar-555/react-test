@@ -1,0 +1,19 @@
+.list-heading{
+    margin-bottom: 3.4rem;
+}
+
+.rating{
+    border: 4px solid #000000;
+    border-radius: 20px;
+    padding: 3px 20px;
+}
+
+.super_hit{
+    background-color: rgb(2, 2, 168);
+    color: #fff;
+}
+
+.average{
+    background-color: rgb(255, 252, 101);
+    color: #000000;
+}
