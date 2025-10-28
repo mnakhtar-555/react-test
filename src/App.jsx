@@ -3,6 +3,7 @@ import "./components/Netflix.css";
 import { EventHandling } from "./components/EventHandling";
 import { EventProps } from "./components/EventProps";
 import {State} from "./components/hooks/State";
+import { DerivedState } from "./components/DerivedState";
 
 const App = () => {
 
@@ -13,7 +14,8 @@ const App = () => {
     <NetflixSeries /> */}
     {/* <EventHandling /> */}
     {/* <EventProps /> */}
-    <State />
+    {/* <State /> */}
+    <DerivedState />
   </section>
   );
 };
